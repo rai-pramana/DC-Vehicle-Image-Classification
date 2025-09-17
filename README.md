@@ -68,7 +68,7 @@ DC-Image-Classification/
 
 ```bash
 git clone <repository-url>
-cd DC-Image-Classification
+cd DC-Vehicle-Image-Classification
 ```
 
 ### 2. Install Dependencies
@@ -80,7 +80,7 @@ pip install -r requirements.txt
 ### 3. Jalankan Notebook
 
 ```bash
-jupyter notebook Template_Submission_Akhir.ipynb
+jupyter notebook.ipynb
 ```
 
 ## Model Formats
